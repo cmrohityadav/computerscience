@@ -681,7 +681,23 @@ Ethernet Frame = Ethernet Header + IP Packet
 
 ## HTTP
 - Hyper Text Transfer Protocol
-- 
+- Application Layer Protocol
+- Communicate Protocol between clients and server
+- defines how requests and response should look and exchanged 
+- build on top of TCP
+- stateless
+- media independent (can transfer almost any type of data)
+- itself does not encrypt data(HTTPS adds TLS)
+- itself does not guarantee delivery (TCP/QUIC handle transport)
+- independent of programming languages
+
+### http 0.9 ,1.0,1.1
+
+### Request Response Structure
+
+
+###
+
 
 
 
